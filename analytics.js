@@ -1,5 +1,5 @@
 /* Set GTM OR GA4, not both. With GTM configure GA4 inside the container. */
-const PI={gtm:'',ga4:''};
+const PI={gtm:'',ga4:'G-0MCMEMXH2Y'};
 window.dataLayer=window.dataLayer||[];
 let enabled=false;
 function track(event,params={}){if(!enabled)return;if(PI.gtm)window.dataLayer.push({event,...params});else if(PI.ga4)window.gtag('event',event,params);}
